@@ -1,1 +1,2 @@
-const title = "ระบบร้านค้า v2.0 ใหม่ล่าสุด";
+const title = "ระบบร้านค้า ProMax 2026";
+const version = "2.1-stable";
